@@ -43,23 +43,36 @@ jobs:
           )
 
       - name: Generate DelphiCodeCoverage report
-        shell: pwsh
+        shell: cmd
         run: |
-          $coverageDir = Join-Path $env:GITHUB_WORKSPACE 'Coverage'
-          if (-not (Test-Path -LiteralPath $coverageDir -PathType Container)) {
-            New-Item -ItemType Directory -Path $coverageDir | Out-Null
-          }
-          & $env:CODECOVERAGE_EXE -v `
-            -lt "$coverageDir\coverage-debug.log" `
-            -m "$env:GITHUB_WORKSPACE\Win32\Debug\Project1.map" `
-            -e "$env:GITHUB_WORKSPACE\Win32\Debug\Project1.exe" `
-            -u Calculadora `
-            -sp "$env:GITHUB_WORKSPACE" `
-            -od "$coverageDir" `
-            -xml -xmllines -html
-          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          $report = Join-Path $coverageDir 'CodeCoverage_Summary.xml'
-          if (-not (Test-Path $report)) { throw 'DelphiCodeCoverage no generó el XML esperado' }
-          if (-not (Select-String -Path $report -Pattern '<linehits' -Quiet)) {
-            throw 'El XML no contiene <linehits>; verifica que DelphiCodeCoverage admita -xmllines'
-          }
+          set "COVERAGE_DIR=%GITHUB_WORKSPACE%\Coverage"
+          if not exist "%CODECOVERAGE_EXE%" (
+            echo ERROR: DelphiCodeCoverage.exe was not found at "%CODECOVERAGE_EXE%"
+            exit /b 1
+          )
+          if not exist "%GITHUB_WORKSPACE%\Win32\Debug\Project1.exe" (
+            echo ERROR: Win32\Debug\Project1.exe was not found
+            exit /b 1
+          )
+          if not exist "%GITHUB_WORKSPACE%\Win32\Debug\Project1.map" (
+            echo ERROR: Win32\Debug\Project1.map was not found
+            exit /b 1
+          )
+          if not exist "%COVERAGE_DIR%" mkdir "%COVERAGE_DIR%"
+          if not exist "%COVERAGE_DIR%" (
+            echo ERROR: Could not create the Coverage directory
+            exit /b 1
+          )
+          "%CODECOVERAGE_EXE%" -e "%GITHUB_WORKSPACE%\Win32\Debug\Project1.exe" -m "%GITHUB_WORKSPACE%\Win32\Debug\Project1.map" -u Calculadora -sp "%GITHUB_WORKSPACE%" -od "%COVERAGE_DIR%" -xml -xmllines -html -v -lt "%COVERAGE_DIR%\coverage-debug.log"
+          set "COVERAGE_EXIT=%ERRORLEVEL%"
+          echo DelphiCodeCoverage exit code: %COVERAGE_EXIT%
+          if not "%COVERAGE_EXIT%"=="0" exit /b %COVERAGE_EXIT%
+          if not exist "%COVERAGE_DIR%\CodeCoverage_Summary.xml" (
+            echo ERROR: DelphiCodeCoverage did not create CodeCoverage_Summary.xml
+            exit /b 1
+          )
+          findstr /C:"<linehits" "%COVERAGE_DIR%\CodeCoverage_Summary.xml" >nul
+          if errorlevel 1 (
+            echo ERROR: CodeCoverage_Summary.xml does not contain line hits
+            exit /b 1
+          )
