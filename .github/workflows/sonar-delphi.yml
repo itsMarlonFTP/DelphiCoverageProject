@@ -13,6 +13,7 @@ jobs:
     runs-on: [self-hosted, Windows, Delphi]
     env:
       DELPHI_ROOT: C:\Program Files (x86)\Embarcadero\Studio\37.0
+      CODECOVERAGE_EXE: C:\tools\CodeCoverage\CodeCoverage.exe
 
     steps:
       - name: Check out repository
@@ -23,7 +24,7 @@ jobs:
         run: |
           call "%DELPHI_ROOT%\bin\rsvars.bat"
           if errorlevel 1 exit /b 1
-          msbuild Project1.dproj /t:Build /p:Config=Debug /p:Platform=Win32 "/p:DCC_Define=CI"
+          msbuild Project1.dproj /t:Build /p:Config=Debug /p:Platform=Win32 "/p:DCC_Define=CI" /p:DCC_MapFile=3
           if errorlevel 1 exit /b 1
           if not exist "Win32\Debug\Project1.exe" (
             echo ERROR: Build did not create Win32\Debug\Project1.exe
@@ -40,3 +41,25 @@ jobs:
             echo ERROR: DUnitX did not create TestResults.xml
             exit /b 1
           )
+
+      - name: Generate DelphiCodeCoverage report
+        shell: pwsh
+        run: |
+          $coverageDir = Join-Path $env:GITHUB_WORKSPACE 'Coverage'
+          if (-not (Test-Path -LiteralPath $coverageDir -PathType Container)) {
+            New-Item -ItemType Directory -Path $coverageDir | Out-Null
+          }
+          & $env:CODECOVERAGE_EXE -v `
+            -lt "$coverageDir\coverage-debug.log" `
+            -m "$env:GITHUB_WORKSPACE\Win32\Debug\Project1.map" `
+            -e "$env:GITHUB_WORKSPACE\Win32\Debug\Project1.exe" `
+            -u Calculadora `
+            -sp "$env:GITHUB_WORKSPACE" `
+            -od "$coverageDir" `
+            -xml -xmllines -html
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $report = Join-Path $coverageDir 'CodeCoverage_Summary.xml'
+          if (-not (Test-Path $report)) { throw 'DelphiCodeCoverage no generó el XML esperado' }
+          if (-not (Select-String -Path $report -Pattern '<linehits' -Quiet)) {
+            throw 'El XML no contiene <linehits>; verifica que DelphiCodeCoverage admita -xmllines'
+          }
