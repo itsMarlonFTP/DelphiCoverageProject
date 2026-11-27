@@ -1,4 +1,4 @@
-name: Análisis Sonar
+name: Pruebas Delphi y cobertura
 
 on:
   push:
@@ -15,7 +15,7 @@ jobs:
       DELPHI_ROOT: C:\Program Files (x86)\Embarcadero\Studio\37.0
       MSBUILD_EXE: C:\Windows\Microsoft.NET\Framework\v4.0.30319\MSBuild.exe
       CODECOVERAGE_EXE: C:\tools\CodeCoverage\CodeCoverage.exe
-      SONAR_SCANNER_EXE: C:\sonar-scanner\sonar-scanner-8.4.0.16527-windows-x64\bin\sonar-scanner.bat
+      # SONAR_SCANNER_EXE: C:\sonar-scanner\sonar-scanner-8.4.0.16527-windows-x64\bin\sonar-scanner.bat
 
     steps:
       - name: Check out repository
@@ -61,24 +61,24 @@ jobs:
             throw 'El XML no contiene <linehits>; verifica que DelphiCodeCoverage admita -xmllines'
           }
 
-      - name: Run SonarCloud analysis
-        shell: pwsh
-        env:
-          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
-        run: |
-          if ([string]::IsNullOrWhiteSpace($env:SONAR_TOKEN)) { throw 'Configura el secret SONAR_TOKEN en GitHub' }
-          & $env:SONAR_SCANNER_EXE `
-            "-Dsonar.token=$env:SONAR_TOKEN" `
-            "-Dsonar.sources=." `
-            "-Dsonar.exclusions=Coverage/**,Win32/**,__history/**,*.dproj,*.dproj.local,*.res" `
-            "-Dsonar.organization=devsecops-axity" `
-            "-Dsonar.projectKey=delphi-unittest" `
-            "-Dsonar.region=us" `
-            "-Dsonar.delphi.toolchain=DCC32" `
-            "-Dsonar.delphi.compilerVersion=VER370" `
-            "-Dsonar.delphi.conditionalDefines=CI" `
-            "-Dsonar.delphi.searchPath=." `
-            "-Dsonar.delphi.coverage.reportPaths=Coverage/CodeCoverage_Summary.xml" `
-            "-Dsonar.delphi.nunit.reportPaths=Win32/Debug/dunitx-results.xml" `
-            "-Dsonar.sourceEncoding=UTF-8"
-          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      # - name: Run SonarCloud analysis
+      #   shell: pwsh
+      #   env:
+      #     SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+      #   run: |
+      #     if ([string]::IsNullOrWhiteSpace($env:SONAR_TOKEN)) { throw 'Configura el secret SONAR_TOKEN en GitHub' }
+      #     & $env:SONAR_SCANNER_EXE `
+      #       "-Dsonar.token=$env:SONAR_TOKEN" `
+      #       "-Dsonar.sources=." `
+      #       "-Dsonar.exclusions=Coverage/**,Win32/**,__history/**,*.dproj,*.dproj.local,*.res" `
+      #       "-Dsonar.organization=devsecops-axity" `
+      #       "-Dsonar.projectKey=delphi-unittest" `
+      #       "-Dsonar.region=us" `
+      #       "-Dsonar.delphi.toolchain=DCC32" `
+      #       "-Dsonar.delphi.compilerVersion=VER370" `
+      #       "-Dsonar.delphi.conditionalDefines=CI" `
+      #       "-Dsonar.delphi.searchPath=." `
+      #       "-Dsonar.delphi.coverage.reportPaths=Coverage/CodeCoverage_Summary.xml" `
+      #       "-Dsonar.delphi.nunit.reportPaths=Win32/Debug/dunitx-results.xml" `
+      #       "-Dsonar.sourceEncoding=UTF-8"
+      #     if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
