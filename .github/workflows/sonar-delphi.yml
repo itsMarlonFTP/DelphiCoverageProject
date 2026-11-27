@@ -13,7 +13,6 @@ jobs:
     runs-on: [self-hosted, Windows, Delphi]
     env:
       DELPHI_ROOT: C:\Program Files (x86)\Embarcadero\Studio\37.0
-      MSBUILD_EXE: C:\Windows\Microsoft.NET\Framework\v4.0.30319\MSBuild.exe
       CODECOVERAGE_EXE: C:\tools\CodeCoverage\CodeCoverage.exe
       # SONAR_SCANNER_EXE: C:\sonar-scanner\sonar-scanner-8.4.0.16527-windows-x64\bin\sonar-scanner.bat
 
@@ -24,6 +23,21 @@ jobs:
       - name: Build Win32 Debug executable and map
         shell: cmd
         run: |
+          set "VSWHERE=%ProgramFiles(x86)%\Microsoft Visual Studio\Installer\vswhere.exe"
+          if not exist "%VSWHERE%" (
+            echo Visual Studio Installer vswhere.exe was not found.
+            exit /b 1
+          )
+          for /f "usebackq delims=" %%i in (`"%VSWHERE%" -latest -version [17.0,18.0^) -products * -requires Microsoft.Component.MSBuild -property installationPath`) do set "VS_PATH=%%i"
+          if not defined VS_PATH (
+            echo A Visual Studio installation with MSBuild was not found.
+            exit /b 1
+          )
+          set "MSBUILD_EXE=%VS_PATH%\MSBuild\Current\Bin\MSBuild.exe"
+          if not exist "%MSBUILD_EXE%" (
+            echo MSBuild was not found at "%MSBUILD_EXE%".
+            exit /b 1
+          )
           call "%DELPHI_ROOT%\bin\rsvars.bat"
           if errorlevel 1 exit /b 1
           "%MSBUILD_EXE%" Project1.dproj /t:Rebuild /p:Config=Debug /p:Platform=Win32 /p:DCC_Define=CI /v:minimal
