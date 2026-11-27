@@ -14,6 +14,7 @@ jobs:
     env:
       DELPHI_ROOT: C:\Program Files (x86)\Embarcadero\Studio\37.0
       CODECOVERAGE_EXE: C:\tools\CodeCoverage\CodeCoverage.exe
+       SONAR_SCANNER_EXE: C:\sonar-scanner\sonar-scanner-8.4.0.16527-windows-x64\bin\sonar-scanner.bat
 
     steps:
       - name: Check out repository
@@ -58,8 +59,8 @@ jobs:
             echo ERROR: Win32\Debug\Project1.map was not found
             exit /b 1
           )
-          if not exist "%COVERAGE_DIR%" mkdir "%COVERAGE_DIR%"
-          if not exist "%COVERAGE_DIR%" (
+          if not exist "%COVERAGE_DIR%\." mkdir "%COVERAGE_DIR%"
+          if not exist "%COVERAGE_DIR%\." (
             echo ERROR: Could not create the Coverage directory
             exit /b 1
           )
@@ -76,3 +77,32 @@ jobs:
             echo ERROR: CodeCoverage_Summary.xml does not contain line hits
             exit /b 1
           )
+
+      - name: Run SonarCloud analysis
+        shell: cmd
+         working-directory: ${{ github.workspace }}
+        env:
+           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+        run: |
+           if not defined SONAR_TOKEN (
+             echo ERROR: Configure the SONAR_TOKEN secret in GitHub
+             exit /b 1
+           )
+           if not exist "%SONAR_SCANNER_EXE%" (
+             echo ERROR: SonarScanner was not found at "%SONAR_SCANNER_EXE%"
+             exit /b 1
+           )
+           call "%SONAR_SCANNER_EXE%" ^
+             "-Dsonar.sources=." ^
+             "-Dsonar.exclusions=Coverage/**,Win32/**,__history/**,*.dproj,*.dproj.local,*.res" ^
+             "-Dsonar.organization=devsecops-axity" ^
+             "-Dsonar.projectKey=delphi-unittest" ^
+             "-Dsonar.region=us" ^
+             "-Dsonar.delphi.toolchain=DCC32" ^
+             "-Dsonar.delphi.compilerVersion=VER370" ^
+             "-Dsonar.delphi.conditionalDefines=CI" ^
+             "-Dsonar.delphi.searchPath=." ^
+             "-Dsonar.delphi.coverage.reportPaths=Coverage" ^
+             "-Dsonar.delphi.nunit.reportPaths=Win32/Debug" ^
+             "-Dsonar.sourceEncoding=UTF-8"
+           if errorlevel 1 exit /b 1
