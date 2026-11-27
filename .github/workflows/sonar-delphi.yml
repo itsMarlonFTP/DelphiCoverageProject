@@ -34,7 +34,7 @@ jobs:
         shell: cmd
         working-directory: Win32/Debug
         run: |
-          Project1.exe --exitbehavior:Continue --xmlfile:TestResults.xml
+          Project1.exe --exitbehavior:Continue --xmlfile:.\TestResults.xml
           if errorlevel 1 exit /b 1
           if not exist "TestResults.xml" (
             echo ERROR: DUnitX did not create TestResults.xml
