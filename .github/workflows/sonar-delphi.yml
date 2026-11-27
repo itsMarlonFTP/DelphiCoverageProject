@@ -1,0 +1,84 @@
+name: Análisis Sonar
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  analyze:
+    runs-on: [self-hosted, Windows, Delphi]
+    env:
+      DELPHI_ROOT: C:\Program Files (x86)\Embarcadero\Studio\37.0
+      MSBUILD_EXE: C:\Windows\Microsoft.NET\Framework\v4.0.30319\MSBuild.exe
+      CODECOVERAGE_EXE: C:\tools\CodeCoverage\CodeCoverage.exe
+      SONAR_SCANNER_EXE: C:\sonar-scanner\sonar-scanner-8.4.0.16527-windows-x64\bin\sonar-scanner.bat
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Build Win32 Debug executable and map
+        shell: cmd
+        run: |
+          call "%DELPHI_ROOT%\bin\rsvars.bat"
+          if errorlevel 1 exit /b 1
+          "%MSBUILD_EXE%" Project1.dproj /t:Rebuild /p:Config=Debug /p:Platform=Win32 /p:DCC_Define=CI /v:minimal
+          if errorlevel 1 exit /b 1
+          if not exist "Win32\Debug\Project1.exe" exit /b 1
+          if not exist "Win32\Debug\Project1.map" exit /b 1
+
+      - name: Run DUnitX tests
+        shell: pwsh
+        working-directory: Win32/Debug
+        run: |
+          .\Project1.exe
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          if (-not (Test-Path .\dunitx-results.xml)) { throw 'DUnitX no generó dunitx-results.xml' }
+
+      - name: Generate DelphiCodeCoverage report
+        shell: pwsh
+        run: |
+          $coverageDir = Join-Path $env:GITHUB_WORKSPACE 'Coverage'
+          if (-not (Test-Path -LiteralPath $coverageDir -PathType Container)) {
+            New-Item -ItemType Directory -Path $coverageDir | Out-Null
+          }
+          & $env:CODECOVERAGE_EXE -v `
+            -lt "$coverageDir\coverage-debug.log" `
+            -m "$env:GITHUB_WORKSPACE\Win32\Debug\Project1.map" `
+            -e "$env:GITHUB_WORKSPACE\Win32\Debug\Project1.exe" `
+            -u Calculadora `
+            -sp "$env:GITHUB_WORKSPACE" `
+            -od "$coverageDir" `
+            -xml -xmllines -html
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $report = Join-Path $coverageDir 'CodeCoverage_Summary.xml'
+          if (-not (Test-Path $report)) { throw 'DelphiCodeCoverage no generó el XML esperado' }
+          if (-not (Select-String -Path $report -Pattern '<linehits' -Quiet)) {
+            throw 'El XML no contiene <linehits>; verifica que DelphiCodeCoverage admita -xmllines'
+          }
+
+      - name: Run SonarCloud analysis
+        shell: pwsh
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+        run: |
+          if ([string]::IsNullOrWhiteSpace($env:SONAR_TOKEN)) { throw 'Configura el secret SONAR_TOKEN en GitHub' }
+          & $env:SONAR_SCANNER_EXE `
+            "-Dsonar.token=$env:SONAR_TOKEN" `
+            "-Dsonar.sources=." `
+            "-Dsonar.exclusions=Coverage/**,Win32/**,__history/**,*.dproj,*.dproj.local,*.res" `
+            "-Dsonar.organization=devsecops-axity" `
+            "-Dsonar.projectKey=delphi-unittest" `
+            "-Dsonar.region=us" `
+            "-Dsonar.delphi.toolchain=DCC32" `
+            "-Dsonar.delphi.compilerVersion=VER370" `
+            "-Dsonar.delphi.conditionalDefines=CI" `
+            "-Dsonar.delphi.searchPath=." `
+            "-Dsonar.delphi.coverage.reportPaths=Coverage/CodeCoverage_Summary.xml" `
+            "-Dsonar.delphi.nunit.reportPaths=Win32/Debug/dunitx-results.xml" `
+            "-Dsonar.sourceEncoding=UTF-8"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }

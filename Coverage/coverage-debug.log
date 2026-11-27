@@ -1,0 +1,434 @@
+Will track coverage for: Calculadora
+Trying to start C:\Users\mdani\Documents\Embarcadero\Studio\Projects\PruebaCodeCoverage\Win32\Debug\Project1.exe with the Parameters :
+Started successfully
+Create Process:24288 name:C:\Users\mdani\Documents\Embarcadero\Studio\Projects\PruebaCodeCoverage\Win32\Debug\Project1.exe
+Adding breakpoints for module:C:\Users\mdani\Documents\Embarcadero\Studio\Projects\PruebaCodeCoverage\Win32\Debug\Project1.exe
+Module name "System.Types" did not match module from address name "System.UITypes" at address:0001ABBF
+Module name "Winapi.ActiveX" did not match module from address name "System.TypInfo" at address:00082750
+Module name "System.Hash" did not match module from address name "System.Math" at address:0008EEEA
+Module name "System.Generics.Defaults" did not match module from address name "System.Generics.Collections" at address:00092697
+Module name "System.Generics.Collections" did not match module from address name "System.TimeSpan" at address:0009564C
+Module name "System.TimeSpan" did not match module from address name "System.Diagnostics" at address:00097454
+Module name "System.Diagnostics" did not match module from address name "System.SyncObjs" at address:00097727
+Module name "System.StrUtils" did not match module from address name "DUnitX.ConsoleWriter.Base" at address:0014E5F8
+Module name "System.RegularExpressionsAPI" did not match module from address name "System.RegularExpressionsCore" at address:001C741B
+Module name "System.RegularExpressions" did not match module from address name "DUnitX.Assert" at address:001CFC16
+Module name "DUnitX.InternalDataProvider" did not match module from address name "DUnitX.Attributes" at address:001DA7CB
+Module name "System.DateUtils" did not match module from address name "DUnitX.ServiceLocator" at address:001F5E9D
+Module name "DUnitX.Loggers.Null" did not match module from address name "DUnitX.Utils.XML" at address:00240E24
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86307 VA:00243484 Base:9175040 Address: 00B04484
+Adding breakpoint for Calculadora.TCalculadora.Sumar in Calculadora.pas
+Creating class info for Calculadora class TCalculadora
+TBreakPoint.Activate:
+Activate Calculadora.pas line 22 BreakPoint at:00B04484
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86308 VA:00243493 Base:9175040 Address: 00B04493
+Adding breakpoint for Calculadora.TCalculadora.Sumar in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 23 BreakPoint at:00B04493
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86309 VA:002434A3 Base:9175040 Address: 00B044A3
+Adding breakpoint for Calculadora.TCalculadora.Sumar in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 24 BreakPoint at:00B044A3
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86310 VA:002434AC Base:9175040 Address: 00B044AC
+Adding breakpoint for Calculadora.TCalculadora.Restar in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 27 BreakPoint at:00B044AC
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86311 VA:002434BB Base:9175040 Address: 00B044BB
+Adding breakpoint for Calculadora.TCalculadora.Restar in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 28 BreakPoint at:00B044BB
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86312 VA:002434CB Base:9175040 Address: 00B044CB
+Adding breakpoint for Calculadora.TCalculadora.Restar in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 29 BreakPoint at:00B044CB
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86313 VA:002434D4 Base:9175040 Address: 00B044D4
+Adding breakpoint for Calculadora.TCalculadora.Multiplicar in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 32 BreakPoint at:00B044D4
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86314 VA:002434E3 Base:9175040 Address: 00B044E3
+Adding breakpoint for Calculadora.TCalculadora.Multiplicar in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 33 BreakPoint at:00B044E3
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86315 VA:002434F3 Base:9175040 Address: 00B044F3
+Adding breakpoint for Calculadora.TCalculadora.Multiplicar in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 34 BreakPoint at:00B044F3
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86316 VA:002434FC Base:9175040 Address: 00B044FC
+Adding breakpoint for Calculadora.TCalculadora.Dividir in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 37 BreakPoint at:00B044FC
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86317 VA:0024350B Base:9175040 Address: 00B0450B
+Adding breakpoint for Calculadora.TCalculadora.Dividir in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 38 BreakPoint at:00B0450B
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86318 VA:00243511 Base:9175040 Address: 00B04511
+Adding breakpoint for Calculadora.TCalculadora.Dividir in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 39 BreakPoint at:00B04511
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86319 VA:00243527 Base:9175040 Address: 00B04527
+Adding breakpoint for Calculadora.TCalculadora.Dividir in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 41 BreakPoint at:00B04527
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86320 VA:00243533 Base:9175040 Address: 00B04533
+Adding breakpoint for Calculadora.TCalculadora.Dividir in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 42 BreakPoint at:00B04533
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86321 VA:00243588 Base:9175040 Address: 00B04588
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 50 BreakPoint at:00B04588
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86322 VA:00243597 Base:9175040 Address: 00B04597
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 51 BreakPoint at:00B04597
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86323 VA:002435A6 Base:9175040 Address: 00B045A6
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 52 BreakPoint at:00B045A6
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86324 VA:002435BC Base:9175040 Address: 00B045BC
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 54 BreakPoint at:00B045BC
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86325 VA:002435C8 Base:9175040 Address: 00B045C8
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 55 BreakPoint at:00B045C8
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86326 VA:002435DE Base:9175040 Address: 00B045DE
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 57 BreakPoint at:00B045DE
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86327 VA:002435EA Base:9175040 Address: 00B045EA
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 58 BreakPoint at:00B045EA
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86328 VA:00243600 Base:9175040 Address: 00B04600
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 60 BreakPoint at:00B04600
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86329 VA:0024360C Base:9175040 Address: 00B0460C
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 61 BreakPoint at:00B0460C
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86330 VA:00243612 Base:9175040 Address: 00B04612
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 62 BreakPoint at:00B04612
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86331 VA:00243626 Base:9175040 Address: 00B04626
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 64 BreakPoint at:00B04626
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86332 VA:0024362C Base:9175040 Address: 00B0462C
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 65 BreakPoint at:00B0462C
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86333 VA:00243639 Base:9175040 Address: 00B04639
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 67 BreakPoint at:00B04639
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86334 VA:0024363F Base:9175040 Address: 00B0463F
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 69 BreakPoint at:00B0463F
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86335 VA:00243650 Base:9175040 Address: 00B04650
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 70 BreakPoint at:00B04650
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86336 VA:0024365F Base:9175040 Address: 00B0465F
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 72 BreakPoint at:00B0465F
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86337 VA:0024366C Base:9175040 Address: 00B0466C
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 75 BreakPoint at:00B0466C
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86338 VA:0024367B Base:9175040 Address: 00B0467B
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 77 BreakPoint at:00B0467B
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86339 VA:0024368C Base:9175040 Address: 00B0468C
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 78 BreakPoint at:00B0468C
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86340 VA:00243696 Base:9175040 Address: 00B04696
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 80 BreakPoint at:00B04696
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86341 VA:002436A4 Base:9175040 Address: 00B046A4
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 82 BreakPoint at:00B046A4
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86342 VA:002436AA Base:9175040 Address: 00B046AA
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 83 BreakPoint at:00B046AA
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86343 VA:002436B8 Base:9175040 Address: 00B046B8
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 85 BreakPoint at:00B046B8
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86344 VA:002436C6 Base:9175040 Address: 00B046C6
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 87 BreakPoint at:00B046C6
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86345 VA:002436CC Base:9175040 Address: 00B046CC
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 88 BreakPoint at:00B046CC
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86346 VA:002436DA Base:9175040 Address: 00B046DA
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 90 BreakPoint at:00B046DA
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86347 VA:002436E8 Base:9175040 Address: 00B046E8
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 92 BreakPoint at:00B046E8
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86348 VA:002436F0 Base:9175040 Address: 00B046F0
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 95 BreakPoint at:00B046F0
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86349 VA:002436FF Base:9175040 Address: 00B046FF
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 96 BreakPoint at:00B046FF
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86350 VA:00243707 Base:9175040 Address: 00B04707
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 98 BreakPoint at:00B04707
+Setting BreakPoint for module: Calculadora unit Calculadora.pas moduleName: Calculadora unitModuleName: Calculadora addr:86351 VA:00243711 Base:9175040 Address: 00B04711
+Adding breakpoint for Calculadora.TCalculadora.CalcularTotalPedido in Calculadora.pas
+TBreakPoint.Activate:
+Activate Calculadora.pas line 99 BreakPoint at:00B04711
+Module name "Calculadora" did not match module from address name "Unit1" at address:0024383B
+Module ctype skipped
+Module delayhlp skipped
+Module DUnitX.FixtureBuilder skipped
+Module DUnitX.InternalDataProvider skipped
+Module DUnitX.Loggers.Null skipped
+Module DUnitX.ServiceLocator skipped
+Module GETMEM skipped
+Module pcre_compile skipped
+Module pcre_exec skipped
+Module pcre_fullinfo skipped
+Module pcre_get skipped
+Module pcre_internal skipped
+Module pcre_jit_compile skipped
+Module pcre_maketables skipped
+Module pcre_newline skipped
+Module pcre_string_utils skipped
+Module pcre_study skipped
+Module pcre_xclass skipped
+Module pcre16_ord2utf16 skipped
+Module pcre16_valid_utf16 skipped
+Module Project1 skipped
+Module sljitExecAllocator skipped
+Module sljitLir skipped
+Module sljitNativeX86_32 skipped
+Module sljitNativeX86_common skipped
+Module sljitUtils skipped
+Module SysInit skipped
+Module System skipped
+Module System.AnsiStrings skipped
+Module System.Character skipped
+Module System.Classes skipped
+Module System.DateUtils skipped
+Module System.Diagnostics skipped
+Module System.Generics.Collections skipped
+Module System.Generics.Defaults skipped
+Module System.Hash skipped
+Module System.Internal.ExcUtils skipped
+Module System.Math skipped
+Module System.RegularExpressions skipped
+Module System.RegularExpressionsAPI skipped
+Module System.RegularExpressionsCore skipped
+Module System.Rtti skipped
+Module System.StrUtils skipped
+Module System.SyncObjs skipped
+Module System.SysUtils skipped
+Module System.TimeSpan skipped
+Module System.Types skipped
+Module System.TypInfo skipped
+Module System.UIConsts skipped
+Module System.UITypes skipped
+Module System.Variants skipped
+Module System.VarUtils skipped
+Module System.Win.Crtl skipped
+Module Unit1 skipped
+Module Winapi.ActiveX skipped
+Module Winapi.PsAPI skipped
+Module Winapi.Windows skipped
+Module Winapi.Windows.PkgHelper skipped
+Module WindowsAPIs skipped
+Done adding  BreakPoints
+Loading DLL at addr:77950000 (\\?\C:\Windows\SysWOW64\ntdll.dll) size :1277440
+Done adding  BreakPoints
+Loading DLL at addr:75AF0000 (\\?\C:\Windows\SysWOW64\kernel32.dll) size :446464
+Done adding  BreakPoints
+Loading DLL at addr:77000000 (\\?\C:\Windows\SysWOW64\KernelBase.dll) size :2642432
+Done adding  BreakPoints
+Loading DLL at addr:75D10000 (\\?\C:\Windows\SysWOW64\ole32.dll) size :826880
+Done adding  BreakPoints
+Loading DLL at addr:75490000 (\\?\C:\Windows\SysWOW64\msvcp_win.dll) size :458752
+Done adding  BreakPoints
+Loading DLL at addr:75520000 (\\?\C:\Windows\SysWOW64\ucrtbase.dll) size :1055232
+Done adding  BreakPoints
+Create thread:24096
+Create thread:28984
+Loading DLL at addr:753E0000 (\\?\C:\Windows\SysWOW64\gdi32.dll) size :105472
+Done adding  BreakPoints
+Loading DLL at addr:76920000 (\\?\C:\Windows\SysWOW64\win32u.dll) size :25088
+Done adding  BreakPoints
+Loading DLL at addr:75E70000 (\\?\C:\Windows\SysWOW64\gdi32full.dll) size :811520
+Done adding  BreakPoints
+Loading DLL at addr:765E0000 (\\?\C:\Windows\SysWOW64\user32.dll) size :953344
+Done adding  BreakPoints
+Create thread:27988
+Loading DLL at addr:75760000 (\\?\C:\Windows\SysWOW64\combase.dll) size :2449920
+Done adding  BreakPoints
+Loading DLL at addr:77750000 (\\?\C:\Windows\SysWOW64\rpcrt4.dll) size :695296
+Done adding  BreakPoints
+Loading DLL at addr:76300000 (\\?\C:\Windows\SysWOW64\oleaut32.dll) size :591360
+Done adding  BreakPoints
+Loading DLL at addr:76850000 (\\?\C:\Windows\SysWOW64\msvcrt.dll) size :754176
+Done adding  BreakPoints
+Loading DLL at addr:75C80000 (\\?\C:\Windows\SysWOW64\advapi32.dll) size :468480
+Done adding  BreakPoints
+Loading DLL at addr:76490000 (\\?\C:\Windows\SysWOW64\sechost.dll) size :478208
+Done adding  BreakPoints
+Couldn't find BreakPoint for exception address:77A6D248
+Loading DLL at addr:76950000 (\\?\C:\Windows\SysWOW64\imm32.dll) size :105472
+Done adding  BreakPoints
+Adding coverage:Calculadora.pas (Calculadora) 22
+Clearing BreakPoint at 00B04484
+De-Activate Calculadora.pas line 22 BreakPoint at:00B04484
+Adding coverage:Calculadora.pas (Calculadora) 23
+Clearing BreakPoint at 00B04493
+De-Activate Calculadora.pas line 23 BreakPoint at:00B04493
+Adding coverage:Calculadora.pas (Calculadora) 24
+Clearing BreakPoint at 00B044A3
+De-Activate Calculadora.pas line 24 BreakPoint at:00B044A3
+Adding coverage:Calculadora.pas (Calculadora) 27
+Clearing BreakPoint at 00B044AC
+De-Activate Calculadora.pas line 27 BreakPoint at:00B044AC
+Adding coverage:Calculadora.pas (Calculadora) 28
+Clearing BreakPoint at 00B044BB
+De-Activate Calculadora.pas line 28 BreakPoint at:00B044BB
+Adding coverage:Calculadora.pas (Calculadora) 29
+Clearing BreakPoint at 00B044CB
+De-Activate Calculadora.pas line 29 BreakPoint at:00B044CB
+Adding coverage:Calculadora.pas (Calculadora) 32
+Clearing BreakPoint at 00B044D4
+De-Activate Calculadora.pas line 32 BreakPoint at:00B044D4
+Adding coverage:Calculadora.pas (Calculadora) 33
+Clearing BreakPoint at 00B044E3
+De-Activate Calculadora.pas line 33 BreakPoint at:00B044E3
+Adding coverage:Calculadora.pas (Calculadora) 34
+Clearing BreakPoint at 00B044F3
+De-Activate Calculadora.pas line 34 BreakPoint at:00B044F3
+Adding coverage:Calculadora.pas (Calculadora) 37
+Clearing BreakPoint at 00B044FC
+De-Activate Calculadora.pas line 37 BreakPoint at:00B044FC
+Adding coverage:Calculadora.pas (Calculadora) 38
+Clearing BreakPoint at 00B0450B
+De-Activate Calculadora.pas line 38 BreakPoint at:00B0450B
+Adding coverage:Calculadora.pas (Calculadora) 41
+Clearing BreakPoint at 00B04527
+De-Activate Calculadora.pas line 41 BreakPoint at:00B04527
+Adding coverage:Calculadora.pas (Calculadora) 42
+Clearing BreakPoint at 00B04533
+De-Activate Calculadora.pas line 42 BreakPoint at:00B04533
+Adding coverage:Calculadora.pas (Calculadora) 39
+Clearing BreakPoint at 00B04511
+De-Activate Calculadora.pas line 39 BreakPoint at:00B04511
+EXCEPTION CODE:0EEDFADE
+Address:7716D444
+EXCEPTION flags:00000001
+---------------Stack trace --------------
+Module : \\?\C:\Windows\SysWOW64\KernelBase.dll Stack frame:7716D444
+Module : \\?\C:\Windows\SysWOW64\KernelBase.dll - no MAP information exists
+Module : C:\Users\mdani\Documents\Embarcadero\Studio\Projects\PruebaCodeCoverage\Win32\Debug\Project1.exe Stack frame:00B04527
+Exact line:Calculadora line 41
+Module : C:\Users\mdani\Documents\Embarcadero\Studio\Projects\PruebaCodeCoverage\Win32\Debug\Project1.exe Stack frame:00B04D70
+After line:Unit1 line 83
+Module : C:\Users\mdani\Documents\Embarcadero\Studio\Projects\PruebaCodeCoverage\Win32\Debug\Project1.exe Stack frame:00ACAD8C
+After line:DUnitX.FixtureBuilder line 61
+Module : C:\Users\mdani\Documents\Embarcadero\Studio\Projects\PruebaCodeCoverage\Win32\Debug\Project1.exe Stack frame:00AE4182
+After line:DUnitX.Loggers.Null line 68
+Module : C:\Users\mdani\Documents\Embarcadero\Studio\Projects\PruebaCodeCoverage\Win32\Debug\Project1.exe Stack frame:00AE4483
+After line:DUnitX.Loggers.Null line 68
+Module : C:\Users\mdani\Documents\Embarcadero\Studio\Projects\PruebaCodeCoverage\Win32\Debug\Project1.exe Stack frame:00AE3B54
+After line:DUnitX.Loggers.Null line 68
+Module : C:\Users\mdani\Documents\Embarcadero\Studio\Projects\PruebaCodeCoverage\Win32\Debug\Project1.exe Stack frame:00AE3B81
+After line:DUnitX.Loggers.Null line 68
+Module : C:\Users\mdani\Documents\Embarcadero\Studio\Projects\PruebaCodeCoverage\Win32\Debug\Project1.exe Stack frame:00AE3779
+After line:DUnitX.Loggers.Null line 68
+No module found for exception address:0000000000B0A33A
+Module : \\?\C:\Windows\SysWOW64\kernel32.dll Stack frame:75B05D49
+Module : \\?\C:\Windows\SysWOW64\kernel32.dll - no MAP information exists
+Module : \\?\C:\Windows\SysWOW64\ntdll.dll Stack frame:779BC88B
+Module : \\?\C:\Windows\SysWOW64\ntdll.dll - no MAP information exists
+Module : \\?\C:\Windows\SysWOW64\ntdll.dll Stack frame:779BC811
+Module : \\?\C:\Windows\SysWOW64\ntdll.dll - no MAP information exists
+No module found for exception address:0000000000B0A22C
+---------------End of Stack trace --------------
+Adding coverage:Calculadora.pas (Calculadora) 50
+Clearing BreakPoint at 00B04588
+De-Activate Calculadora.pas line 50 BreakPoint at:00B04588
+Adding coverage:Calculadora.pas (Calculadora) 51
+Clearing BreakPoint at 00B04597
+De-Activate Calculadora.pas line 51 BreakPoint at:00B04597
+Adding coverage:Calculadora.pas (Calculadora) 54
+Clearing BreakPoint at 00B045BC
+De-Activate Calculadora.pas line 54 BreakPoint at:00B045BC
+Adding coverage:Calculadora.pas (Calculadora) 57
+Clearing BreakPoint at 00B045DE
+De-Activate Calculadora.pas line 57 BreakPoint at:00B045DE
+Adding coverage:Calculadora.pas (Calculadora) 60
+Clearing BreakPoint at 00B04600
+De-Activate Calculadora.pas line 60 BreakPoint at:00B04600
+Adding coverage:Calculadora.pas (Calculadora) 61
+Clearing BreakPoint at 00B0460C
+De-Activate Calculadora.pas line 61 BreakPoint at:00B0460C
+Adding coverage:Calculadora.pas (Calculadora) 64
+Clearing BreakPoint at 00B04626
+De-Activate Calculadora.pas line 64 BreakPoint at:00B04626
+Adding coverage:Calculadora.pas (Calculadora) 67
+Clearing BreakPoint at 00B04639
+De-Activate Calculadora.pas line 67 BreakPoint at:00B04639
+Adding coverage:Calculadora.pas (Calculadora) 75
+Clearing BreakPoint at 00B0466C
+De-Activate Calculadora.pas line 75 BreakPoint at:00B0466C
+Adding coverage:Calculadora.pas (Calculadora) 82
+Clearing BreakPoint at 00B046A4
+De-Activate Calculadora.pas line 82 BreakPoint at:00B046A4
+Adding coverage:Calculadora.pas (Calculadora) 85
+Clearing BreakPoint at 00B046B8
+De-Activate Calculadora.pas line 85 BreakPoint at:00B046B8
+Adding coverage:Calculadora.pas (Calculadora) 95
+Clearing BreakPoint at 00B046F0
+De-Activate Calculadora.pas line 95 BreakPoint at:00B046F0
+Adding coverage:Calculadora.pas (Calculadora) 98
+Clearing BreakPoint at 00B04707
+De-Activate Calculadora.pas line 98 BreakPoint at:00B04707
+Adding coverage:Calculadora.pas (Calculadora) 99
+Clearing BreakPoint at 00B04711
+De-Activate Calculadora.pas line 99 BreakPoint at:00B04711
+Thread exit:27988
+Thread exit:28984
+Thread exit:24096
+Process 24288 exiting. Exit code :0
+Finished processing debug events
+ProcedureReport
+Generating reports
+Generating coverage report
+Source dir: C:\Users\mdani\Documents\Embarcadero\Studio\Projects\PruebaCodeCoverage
+Output dir: C:\Users\mdani\Documents\Embarcadero\Studio\Projects\PruebaCodeCoverage\Coverage
+Generating xml coverage report
+Coverage for module: Calculadora
+Finished generating reports
+
+Summary:
+
++-----------+-----------+-----------+
+|   Lines   |  Covered  | Covered % |
++-----------+-----------+-----------+
+|        45 |        28 |      62 % |
++-----------+-----------+-----------+

@@ -1,0 +1,204 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type" />
+<title>Delphi CodeCoverage Coverage Report</title>
+<style type="text/css">
+body {max-width: max-content;margin: auto;}
+table {border-spacing:0;}
+table, td, th {border: 0;}
+td, th {background: white; margin: 0; padding: .5em 1em}
+table small { color: #777; }
+p, h1, h2, h3, th {font-family: verdana,arial,sans-serif; font-size: 10pt;}
+td {font-family: consolas,courier,monospace; font-size: 10pt;}
+thead, th {background: #808C98; color: white; }
+table th small { color: #ddd; }
+th[idx] {cursor: pointer; user-select: none;}
+table.o tr td:nth-child(1) {font-weight: bold;}
+table.o tr td:nth-child(2) {text-align: right;}
+table.o tr td {border-width: 1px;}
+table.s {width: calc(min(80em, 95vw));}
+table.s tr td {padding: .1em .5em; white-space: pre-wrap;}
+table.s tr td:first-child {text-align: right; font-weight: bold; vertical-align: top}
+table.s tr.notcovered td {background: #ddf;}
+table.s tr.nocodegen td {background: #ffe;}
+table.s tr.covered td {background: #cfc;}
+table.s tr.covered td:first-child {color: green;}
+table.s {border-width: 1px 0 1px 1px;}
+table.sum td { background-position: 50%; background-repeat: no-repeat; background-size: 90% 70%; }
+table.sum tr:nth-child(odd) td { background-color: #f4f4f4}
+table.sum tr:hover td, tr:hover td a { filter: invert(10%) }
+table.sum tr th {text-align:left; border: .5px solid #5d4e4c; height: 1em}
+table.sum tr td {text-align:right;}
+table.sum tr td:first-child {text-align:left;}
+table.sum thead th { position: sticky; top:0; }
+table.sum thead tr + tr th { position: sticky; top: calc(2.5em - 2px); }
+table.sum tfoot th { position: sticky; bottom:0; }
+table.sum tfoot th+th {text-align: right;}
+table.sum a, table.sum a:visited {color: #5d4e4c; text-decoration: none;}
+#nav {position: fixed;overflow: visible;left: min(calc(50% + 41em), calc(100% - 6em));padding: .1em .5em .1em .2em;background: white;box-shadow: 1px 1px 3px #888;}
+#nav div {opacity: .3; user-select: none; pointer-events: none;}
+#nav div.active {opacity: 1;	cursor: pointer;	pointer-events: initial;}
+#nav div.active:hover {color: #00A;}
+</style>
+</head>
+<body>
+<p>Coverage report for <bold>Calculadora (C:\Users\mdani\Documents\Embarcadero\Studio\Projects\PruebaCodeCoverage\Calculadora.pas)</bold>.</p>
+<p>Generated at 11/26/2026 4:49:47 PM by <a href="https://github.com/DelphiCodeCoverage/DelphiCodeCoverage" target="_blank" title="DelphiCodeCoverage on GitHub">DelphiCodeCoverage</a> - an open source tool for Delphi Code Coverage.</p>
+<p>Statistics for C:\Users\mdani\Documents\Embarcadero\Studio\Projects\PruebaCodeCoverage\Calculadora.pas</p>
+<table class="o"><tr><td>Number of lines covered<td>28<td rowspan=3 style="background: conic-gradient(#9fe098 62%, #eee 62%);width: 4.5em; border-radius: 50%"><tr><td>Number of lines with code gen<td>45<tr><td>Line coverage<td>62<small>.2</small>&nbsp;%</table>
+<br><br>
+<div id="nav"><div id="nav-prev">&#x25b2; Prev</div><div id="nav-next">&#x25bc; Next</div></div>
+<table class="s">
+<tr class="nocodegen"><td>1<td>unit Calculadora;
+<tr class="nocodegen"><td>2<td>
+<tr class="nocodegen"><td>3<td>interface
+<tr class="nocodegen"><td>4<td>
+<tr class="nocodegen"><td>5<td>uses
+<tr class="nocodegen"><td>6<td>  System.SysUtils;
+<tr class="nocodegen"><td>7<td>
+<tr class="nocodegen"><td>8<td>type
+<tr class="nocodegen"><td>9<td>  TCalculadora = class
+<tr class="nocodegen"><td>10<td>  public
+<tr class="nocodegen"><td>11<td>    function Sumar(A, B: Integer): Integer;
+<tr class="nocodegen"><td>12<td>    function Restar(A, B: Integer): Integer;
+<tr class="nocodegen"><td>13<td>    function Multiplicar(A, B: Integer): Integer;
+<tr class="nocodegen"><td>14<td>    function Dividir(A, B: Integer): Double;
+<tr class="nocodegen"><td>15<td>    function CalcularTotalPedido(AImporte: Double; ADescuentoPorcentaje: Integer;
+<tr class="nocodegen"><td>16<td>      AEsSocio: Boolean; ACodigoEntrega: Integer; ACuponValido: Boolean): Double;
+<tr class="nocodegen"><td>17<td>  end;
+<tr class="nocodegen"><td>18<td>
+<tr class="nocodegen"><td>19<td>implementation
+<tr class="nocodegen"><td>20<td>
+<tr class="nocodegen"><td>21<td>function TCalculadora.Sumar(A, B: Integer): Integer;
+<tr class="covered"><td>22<td>begin
+<tr class="covered"><td>23<td>  Result := A + B;
+<tr class="covered"><td>24<td>end;
+<tr class="nocodegen"><td>25<td>
+<tr class="nocodegen"><td>26<td>function TCalculadora.Restar(A, B: Integer): Integer;
+<tr class="covered"><td>27<td>begin
+<tr class="covered"><td>28<td>  Result := A - B;
+<tr class="covered"><td>29<td>end;
+<tr class="nocodegen"><td>30<td>
+<tr class="nocodegen"><td>31<td>function TCalculadora.Multiplicar(A, B: Integer): Integer;
+<tr class="covered"><td>32<td>begin
+<tr class="covered"><td>33<td>  Result := A * B;
+<tr class="covered"><td>34<td>end;
+<tr class="nocodegen"><td>35<td>
+<tr class="nocodegen"><td>36<td>function TCalculadora.Dividir(A, B: Integer): Double;
+<tr class="covered"><td>37<td>begin
+<tr class="covered"><td>38<td>  if B = 0 then
+<tr class="covered"><td>39<td>    raise Exception.Create('No se puede dividir entre cero');
+<tr class="nocodegen"><td>40<td>
+<tr class="covered"><td>41<td>  Result := A / B;
+<tr class="covered"><td>42<td>end;
+<tr class="nocodegen"><td>43<td>
+<tr class="nocodegen"><td>44<td>function TCalculadora.CalcularTotalPedido(AImporte: Double;
+<tr class="nocodegen"><td>45<td>  ADescuentoPorcentaje: Integer; AEsSocio: Boolean; ACodigoEntrega: Integer;
+<tr class="nocodegen"><td>46<td>  ACuponValido: Boolean): Double;
+<tr class="nocodegen"><td>47<td>var
+<tr class="nocodegen"><td>48<td>  Subtotal: Double;
+<tr class="nocodegen"><td>49<td>  CostoEntrega: Double;
+<tr class="covered"><td>50<td>begin
+<tr class="covered"><td>51<td>  if AImporte &lt; 0 then
+<tr class="notcovered"><td>52<td>    raise Exception.Create('El importe no puede ser negativo');
+<tr class="nocodegen"><td>53<td>
+<tr class="covered"><td>54<td>  if (ADescuentoPorcentaje &lt; 0) or (ADescuentoPorcentaje &gt; 100) then
+<tr class="notcovered"><td>55<td>    raise Exception.Create('El descuento debe estar entre 0 y 100');
+<tr class="nocodegen"><td>56<td>
+<tr class="covered"><td>57<td>  if (ACodigoEntrega &lt; 0) or (ACodigoEntrega &gt; 2) then
+<tr class="notcovered"><td>58<td>    raise Exception.Create('El codigo de entrega no es valido');
+<tr class="nocodegen"><td>59<td>
+<tr class="covered"><td>60<td>  Subtotal := AImporte;
+<tr class="covered"><td>61<td>  if ADescuentoPorcentaje &gt; 0 then
+<tr class="notcovered"><td>62<td>    Subtotal := Subtotal * (1 - ADescuentoPorcentaje / 100);
+<tr class="nocodegen"><td>63<td>
+<tr class="covered"><td>64<td>  if AEsSocio then
+<tr class="notcovered"><td>65<td>    Subtotal := Subtotal * 0.95;
+<tr class="nocodegen"><td>66<td>
+<tr class="covered"><td>67<td>  if ACuponValido then
+<tr class="nocodegen"><td>68<td>  begin
+<tr class="notcovered"><td>69<td>    if Subtotal &gt;= 100 then
+<tr class="notcovered"><td>70<td>      Subtotal := Subtotal * 0.90
+<tr class="nocodegen"><td>71<td>    else
+<tr class="notcovered"><td>72<td>      Subtotal := Subtotal * 0.95;
+<tr class="nocodegen"><td>73<td>  end;
+<tr class="nocodegen"><td>74<td>
+<tr class="covered"><td>75<td>  case ACodigoEntrega of
+<tr class="nocodegen"><td>76<td>    0:
+<tr class="notcovered"><td>77<td>      if Subtotal &gt;= 500 then
+<tr class="notcovered"><td>78<td>        CostoEntrega := 0
+<tr class="nocodegen"><td>79<td>      else
+<tr class="notcovered"><td>80<td>        CostoEntrega := 15;
+<tr class="nocodegen"><td>81<td>    1:
+<tr class="covered"><td>82<td>      if AEsSocio then
+<tr class="notcovered"><td>83<td>        CostoEntrega := 10
+<tr class="nocodegen"><td>84<td>      else
+<tr class="covered"><td>85<td>        CostoEntrega := 25;
+<tr class="nocodegen"><td>86<td>    2:
+<tr class="notcovered"><td>87<td>      if AEsSocio then
+<tr class="notcovered"><td>88<td>        CostoEntrega := 20
+<tr class="nocodegen"><td>89<td>      else
+<tr class="notcovered"><td>90<td>        CostoEntrega := 40;
+<tr class="nocodegen"><td>91<td>  else
+<tr class="notcovered"><td>92<td>    CostoEntrega := 0;
+<tr class="nocodegen"><td>93<td>  end;
+<tr class="nocodegen"><td>94<td>
+<tr class="covered"><td>95<td>  if Subtotal = 0 then
+<tr class="notcovered"><td>96<td>    CostoEntrega := 0;
+<tr class="nocodegen"><td>97<td>
+<tr class="covered"><td>98<td>  Result := Subtotal + CostoEntrega;
+<tr class="covered"><td>99<td>end;
+<tr class="nocodegen"><td>100<td>
+<tr class="nocodegen"><td>101<td>end.
+</table>
+<script>(function () {
+var starts = [],prev = document.getElementById("nav-prev"),next = document.getElementById("nav-next");
+(function () {
+var p;
+document.querySelectorAll("table.s tr").forEach(r => {
+if (r.classList.contains("notcovered")) {
+if (!p) starts.push(r);
+p = r;
+} else { p = null }
+})
+})();
+function findPrev() {
+var y = prev.getBoundingClientRect().top - 4;
+for (var i=starts.length-1; i>=0; i--) {
+if (starts[i].getBoundingClientRect().top < y) return starts[i]
+}
+}
+function findNext() {
+var y = next.getBoundingClientRect().top + 4;
+for (var i=0; i<starts.length; i++) {
+if (starts[i].getBoundingClientRect().top > y) return starts[i];
+}
+}
+function onScroll() {
+prev.setAttribute("class", findPrev() ? "active" : "");
+next.setAttribute("class", findNext() ? "active" : "");
+onScroll.pending = 0;
+}
+document.addEventListener("scroll", function() {
+if (!onScroll.pending) { onScroll.pending = requestAnimationFrame(onScroll) }
+});
+onScroll();
+function scrollTo(row) {
+if (row) window.scrollTo({ behavior: "smooth", top: window.scrollY+row.getBoundingClientRect().top-prev.getBoundingClientRect().top });
+}
+next.addEventListener("click", () => scrollTo(findNext()) );
+prev.addEventListener("click", () => scrollTo(findPrev()) );
+})();</script>
+<script>
+const getCellValue = (tr, idx) => tr.children[idx].innerText || tr.children[idx].textContent;
+const comparer = (idx, asc) => (a, b) => ((v1, v2) =>!isNaN(parseFloat(v1 || "-")) && !isNaN(parseFloat(v2 || "-")) ? parseFloat(v1)-parseFloat(v2) : v1.toString().localeCompare(v2))(getCellValue(asc ? a : b, idx), getCellValue(asc ? b : a, idx));
+document.querySelectorAll("thead th[idx]").forEach(th => th.addEventListener("click", (() => {
+	const table = th.closest("table").querySelector("tbody");
+	Array.from(table.querySelectorAll("tr"))
+		.sort(comparer(+th.getAttribute("idx"), this.asc = !this.asc))
+		.forEach(tr => table.appendChild(tr) );
+	})));
+</script>
+</body>
+</html>
